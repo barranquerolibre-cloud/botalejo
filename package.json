@@ -1,0 +1,21 @@
+{
+  "name": "diegoabogadobot",
+  "version": "1.0.0",
+  "description": "Bot académico de Telegram sobre Derecho Administrativo Colombiano",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Diego Alejandro Escobar Carmona",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.1.0",
+    "node-telegram-bot-api": "^1.1.0"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
